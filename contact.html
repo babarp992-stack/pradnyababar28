@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Mahavista</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .contact-form-section {
+      max-width: 650px;
+      margin: 50px auto;
+      padding: 35px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 10px 35px rgba(0,0,0,.12);
+    }
+
+    .contact-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .contact-heading h1 {
+      color: #183d32;
+      font-size: 34px;
+      margin-bottom: 10px;
+    }
+
+    .contact-heading p {
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .contact-tag {
+      color: #16845b;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .contact-form .form-group {
+      margin-bottom: 20px;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #263b33;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px;
+      border: 1px solid #d5dfd8;
+      border-radius: 10px;
+      background: #f7faf8;
+      font: inherit;
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #16845b;
+      box-shadow: 0 0 0 3px rgba(22,132,91,.12);
+    }
+
+    .contact-form textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .contact-submit {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #16845b;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .contact-submit:hover {
+      background: #106746;
+    }
+
+    #successMessage {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: #e8f7ed;
+      color: #16845b;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    @media (max-width: 700px) {
+      .contact-form-section {
+        margin: 25px 12px;
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">🏔️ <span>Maha</span>vista</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="forts.html">Forts</a>
+    <a href="beaches.html">Beaches</a>
+    <a href="hill-stations.html">Hill Stations</a>
+    <a href="gallery.html">Gallery</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-banner">
+  <h1>Get in Touch</h1>
+  <p>Questions or suggestions? We'd love to hear from you.</p>
+</section>
+
+<main class="container">
+
+  <section class="contact-form-section">
+
+    <div class="contact-heading">
+      <span class="contact-tag">MAHAVISTA TOURISM</span>
+      <h1>Contact Us</h1>
+      <p>Have a question or suggestion? Send us a message.</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email address" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject"
+               placeholder="Enter the subject" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message"
+                  placeholder="Write your message here..."
+                  required></textarea>
+      </div>
+
+      <button type="submit" class="contact-submit">
+        Send Message →
+      </button>
+
+      <p id="successMessage">Message Sent Successfully!</p>
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="index.html">🏔️ <span>Maha</span>vista</a>
+      <p>Explore, discover and experience Maharashtra.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <p><a href="about.html">About Mahavista</a></p>
+      <p><a href="forts.html">Forts</a></p>
+      <p><a href="beaches.html">Beaches</a></p>
+      <p><a href="hill-stations.html">Hill Stations</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("successMessage").style.display = "block";
+
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
